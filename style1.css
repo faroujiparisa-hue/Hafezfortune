@@ -1,0 +1,27 @@
+body {
+    background-color: #800020;
+}body {color:#171717}
+h1{font-family:Gulzar;}
+h1{margin:0;}
+button{ background-color:#800020;
+color:D4AF37;
+cuser:pointer;}#poem {
+    margin: 30px auto;
+    padding: 25px;
+    max-width: 600px;
+    background: #F3E5C8;
+    color: #4A0718;
+    border: 2px solid #D4AF37;
+    border-radius: 15px;
+    text-align: center;
+    font-family: serif;
+    font-size: 20px;
+    line-height: 2.2;
+}.hafez-gif {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    width: 65px;
+    height: auto;
+    z-index: 10;
+}
